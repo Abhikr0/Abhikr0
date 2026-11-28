@@ -1,5 +1,5 @@
 <h1 align="center">Hi 👋, I'm Abhishek Kumar</h1>
-<h3 align="center">Software Engineer | AI, Web Dev & IoT Enthusiast 🚀</h3>
+<h3 align="center">Forward Deployed Engineer | AI, Security , Web  & IoT Enthusiast 🚀</h3>
 
 <p align="center">
   <a href="https://git.io/typing-svg">
@@ -80,23 +80,6 @@
 | **Mobile Price Prediction** | ML model forecasting mobile prices with 92% accuracy using XGBoost. | Python, XGBoost |
 | **Khaatabook** | Comprehensive full-stack application for managing ledgers and financial records. | Node.js, Express, DB |
 
----
-
-### 💼 Experience & 🎓 Education
-
-* **Supply Chain Operator & Production** @ *Flipkart* (2022)
-  * Managed warehouse Excel and inventory operations.
-* **B.Tech in Information Technology** @ *CSVTU, Bhilai* (2020 - 2024)
-  * Graduated with 74% Marks.
-
----
-
-### 🏆 Awards & Certifications
-
-- 🏅 **Global Rank 832** - TCS CODEVITA-11
-- 🥇 **1st Prize** - Problem Solving Biz Model
-- 📜 **Google Cloud GenAI Fundamentals**
-- 📜 **Oracle Cloud Foundations Associate**
 
 ---
 
